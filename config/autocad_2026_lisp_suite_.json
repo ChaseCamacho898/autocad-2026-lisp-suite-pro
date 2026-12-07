@@ -1,0 +1,7 @@
+{
+  "package": "autocad-2026-lisp-suite-pro",
+  "target": "Autodesk AutoCAD 2026 LISP Automation & Block Library",
+  "version": "v2.5.0",
+  "arch": "x86_64",
+  "salt": "e6515f"
+}
